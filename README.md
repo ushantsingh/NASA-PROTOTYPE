@@ -45,14 +45,12 @@ graph TD
         PollinatorData[(🐝 Pollinator Activity)]
         GrowthModels[(📈 Plant Growth Cycles)]
     end
-
     Controls -->|Month Index (0-11)| PhenologyData
-    Controls -->|Toggle States| PollinatorData
-    
+    Controls -->|Toggle States| PollinatorData    
     PhenologyData -->|Status & Colors| Map
-    PhenologyData -->|Intensity Forecast| Charts
-```
+    PhenologyData -->|Intensity Forecast| Charts 
     GrowthModels -->|Stage Details| UI
+```
 
 
 🛠️ Tech Stack
