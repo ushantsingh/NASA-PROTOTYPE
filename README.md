@@ -1,6 +1,6 @@
 # 🌸 BloomWatch: Global Flowering Phenology
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Project-emerald?style=for-the-badge)](https://reliable-duckanoo-8392bd.netlify.app)
+[![Live Demo](https://img.shields.io/badge/Live_Demo-View_Project-emerald?style=for-the-badge)](https://astounding-puppy-f5419f.netlify.app/)
 [![Hackathon](https://img.shields.io/badge/NASA_Space_Apps-2025-blue?style=for-the-badge)](https://www.spaceappschallenge.org/)
 
 **BloomWatch** is an interactive, web-based dashboard designed to track, visualize, and forecast global flowering phenology. Built for the NASA Space Apps Challenge by team **The Spartans**, it provides a comprehensive view of plant growth cycles, bloom intensities, and pollinator activities across various global hotspots.
