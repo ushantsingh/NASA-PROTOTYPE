@@ -52,17 +52,17 @@ graph TD
 ```
 
 🛠️ Tech Stack
-Frontend Framework: HTML5, CSS3, Vanilla JavaScript
+* Frontend Framework: HTML5, CSS3, Vanilla JavaScript
 
-Styling: Tailwind CSS (via CDN)
+* Styling: Tailwind CSS (via CDN)
 
-Map Rendering: Leaflet.js with CARTO Dark Matter basemap
+* Map Rendering: Leaflet.js with CARTO Dark Matter basemap
 
-Data Visualization: Chart.js
+* Data Visualization: Chart.js
 
-Geocoding: OpenStreetMap (Nominatim API)
+* Geocoding: OpenStreetMap (Nominatim API)
 
-Icons: Lucide Icons
+* Icons: Lucide Icons
 
 1. 🚀 Running Locally
     Since this is a client-side application, running it locally is incredibly simple.
