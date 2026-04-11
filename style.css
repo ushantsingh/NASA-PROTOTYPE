@@ -1,0 +1,58 @@
+body {
+    font-family: 'Inter', sans-serif;
+    overflow: hidden;
+}
+
+.leaflet-popup-content-wrapper {
+    background-color: #1f2937; /* bg-gray-800 */
+    color: #f3f4f6; /* text-gray-200 */
+    border-radius: 8px;
+}
+
+.leaflet-popup-tip {
+    background-color: #1f2937;
+}
+
+.leaflet-popup-content {
+    margin: 12px;
+}
+
+.leaflet-container a.leaflet-popup-close-button {
+    color: #f3f4f6;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 6px;
+}
+
+::-webkit-scrollbar-track {
+    background: #1f2937;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #4b5563;
+    border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #6b7280;
+}
+
+/* Modal styles */
+.modal-overlay {
+    transition: opacity 0.3s ease;
+}
+
+.modal-content {
+    transition: transform 0.3s ease;
+}
+
+/* Growth stage connector */
+.stage-connector {
+    flex-grow: 1;
+    height: 2px;
+    background-image: linear-gradient(to right, #4b5563 50%, transparent 50%);
+    background-size: 8px 2px;
+    background-repeat: repeat-x;
+}
