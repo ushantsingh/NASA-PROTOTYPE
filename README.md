@@ -45,9 +45,10 @@ graph TD
         PollinatorData[(🐝 Pollinator Activity)]
         GrowthModels[(📈 Plant Growth Cycles)]
     end
-```
+
     Controls -->|Month Index (0-11)| PhenologyData
-    Controls -->|Toggle States| PollinatorData    
+    Controls -->|Toggle States| PollinatorData
+```
     PhenologyData -->|Status & Colors| Map
     PhenologyData -->|Intensity Forecast| Charts 
     GrowthModels -->|Stage Details| UI
@@ -113,6 +114,6 @@ graph TD
     ```
 
 👥 Team
-    Built with ❤️ by The Spartans for the NASA Space Apps Challenge 2025.
+    Built by The Spartans for the NASA Space Apps Challenge 2025.
 
     Focus Area: Biological Diversity & Agricultural Predictive Systems
