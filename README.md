@@ -18,6 +18,7 @@
 
 ## 🏗️ System Architecture & Data Flow
 ```mermaid
+
 graph TD
     %% User Interaction
     User((🧑‍💻 User)) -->|Interacts with| UI[🖥️ User Interface]
@@ -51,7 +52,7 @@ graph TD
     PhenologyData -->|Status & Colors| Map
     PhenologyData -->|Intensity Forecast| Charts
     GrowthModels -->|Stage Details| UI
-```
+
 
 🛠️ Tech Stack
     Frontend Framework: HTML5, CSS3, Vanilla JavaScript
