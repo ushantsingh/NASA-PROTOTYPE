@@ -45,14 +45,14 @@ graph TD
         PollinatorData[(🐝 Pollinator Activity)]
         GrowthModels[(📈 Plant Growth Cycles)]
     end
-
+```
     Controls -->|Month Index (0-11)| PhenologyData
     Controls -->|Toggle States| PollinatorData
     
     PhenologyData -->|Status & Colors| Map
     PhenologyData -->|Intensity Forecast| Charts
     GrowthModels -->|Stage Details| UI
-```
+
 
 🛠️ Tech Stack
     Frontend Framework: HTML5, CSS3, Vanilla JavaScript
@@ -88,7 +88,6 @@ graph TD
             # Then visit http://localhost:8000
         ```
     📱 Application Flow
-    Code snippet
     ```
     sequenceDiagram
         participant User
