@@ -22,6 +22,7 @@
 graph TD
     %% User Interaction
     User((🧑‍💻 User)) -->|Interacts with| UI[🖥️ User Interface]
+```
     
     %% UI Components
     subgraph Frontend [Dashboard Components]
@@ -51,7 +52,7 @@ graph TD
     PhenologyData -->|Status & Colors| Map
     PhenologyData -->|Intensity Forecast| Charts
     GrowthModels -->|Stage Details| UI
-```
+
 
 🛠️ Tech Stack
     Frontend Framework: HTML5, CSS3, Vanilla JavaScript
