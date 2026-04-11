@@ -50,3 +50,68 @@ graph TD
     PhenologyData -->|Intensity Forecast| Charts
     GrowthModels -->|Stage Details| UI
 ```
+
+🛠️ Tech Stack
+Frontend Framework: HTML5, CSS3, Vanilla JavaScript
+
+Styling: Tailwind CSS (via CDN)
+
+Map Rendering: Leaflet.js with CARTO Dark Matter basemap
+
+Data Visualization: Chart.js
+
+Geocoding: OpenStreetMap (Nominatim API)
+
+Icons: Lucide Icons
+
+1. 🚀 Running Locally
+    Since this is a client-side application, running it locally is incredibly simple.
+    
+    Clone the repository:
+    
+    Bash
+   ```
+       git clone [https://github.com/ushantsingh/NASA-PROTOTYPE.git](https://github.com/ushantsingh/NASA-PROTOTYPE.git)
+    cd NASA-PROTOTYPE
+   ```
+
+2. Open the application:
+    Simply open the index.html file in your preferred web browser. Alternatively, if you use VS Code, you can use the Live Server extension for     a better development experience.
+
+    Bash
+   ```
+       # If you have Python installed, you can spin up a quick server:
+    python -m http.server 8000
+    # Then visit http://localhost:8000
+   ```
+
+📱 Application Flow
+
+```
+    sequenceDiagram
+    participant User
+    participant Dashboard
+    participant MapEngine
+    participant GeocodingAPI
+
+    User->>Dashboard: Adjusts Time Slider (e.g., to 'April')
+    Dashboard->>MapEngine: Re-render markers with 'April' NDVI data
+    MapEngine-->>Dashboard: Update visual Bloom Status
+    
+    User->>Dashboard: Clicks "Central Valley, California"
+    Dashboard->>Dashboard: Update Chart.js with predictive data
+    Dashboard->>Dashboard: Show detailed plant info card
+    
+    User->>Dashboard: Clicks "View Growth Cycle"
+    Dashboard->>Dashboard: Open interactive modal for specific species
+    
+    User->>Dashboard: Searches "Tokyo, Japan"
+    Dashboard->>GeocodingAPI: Fetch coordinates for "Tokyo"
+    GeocodingAPI-->>Dashboard: Return Lat: 35.68, Lng: 139.69
+    Dashboard->>MapEngine: Fly map to new coordinates
+```
+
+👥 Team
+    Built by The Spartans for the NASA Space Apps Challenge 2025.
+
+Focus Area: Biological Diversity & Agricultural Predictive Systems
