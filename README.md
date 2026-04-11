@@ -5,7 +5,6 @@
 
 **BloomWatch** is an interactive, web-based dashboard designed to track, visualize, and forecast global flowering phenology. Built for the NASA Space Apps Challenge by team **The Spartans**, it provides a comprehensive view of plant growth cycles, bloom intensities, and pollinator activities across various global hotspots.
 
----
 
 ## ✨ Features
 
@@ -16,7 +15,6 @@
 * 🚁 **Multi-Layer Data**: Toggle between Bloom Markers, Drone Coverage radii, and Pollinator Activity zones.
 * 🌱 **Interactive Growth Cycles**: Visual breakdown of plant-specific growth stages (e.g., Almonds, Lavender, Cherry Blossoms) via a dynamic modal.
 
----
 
 ## 🏗️ System Architecture & Data Flow
 
