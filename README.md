@@ -17,7 +17,6 @@
 
 
 ## 🏗️ System Architecture & Data Flow
-
 ```mermaid
 graph TD
     %% User Interaction
