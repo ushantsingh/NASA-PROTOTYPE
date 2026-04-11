@@ -51,9 +51,8 @@ graph TD
     
     PhenologyData -->|Status & Colors| Map
     PhenologyData -->|Intensity Forecast| Charts
-    GrowthModels -->|Stage Details| UI
-
 ```
+    GrowthModels -->|Stage Details| UI
 
 
 🛠️ Tech Stack
